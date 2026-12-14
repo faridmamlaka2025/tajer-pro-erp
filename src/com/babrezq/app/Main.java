@@ -41,7 +41,6 @@ public class Main extends Activity {
         webSettings.setBuiltInZoomControls(true);
         webSettings.setDisplayZoomControls(false);
         webSettings.setCacheMode(WebSettings.LOAD_DEFAULT);
-        webSettings.setAppCacheEnabled(true);
 
         webView.setWebViewClient(new WebViewClient() {
             @Override
