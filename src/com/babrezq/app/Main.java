@@ -75,3 +75,4 @@ public class Main extends Activity {
         super.onDestroy();
     }
 }
+// Bab Rezq APK build - WebView wrapper for https://babrezq.com
